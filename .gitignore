@@ -1,0 +1,6 @@
+wheels/
+work/
+dist/
+vcpkg_installed/
+.venv-build/
+.venv-py313/
