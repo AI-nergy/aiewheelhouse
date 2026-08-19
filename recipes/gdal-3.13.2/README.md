@@ -1,4 +1,4 @@
-# GDAL with LERC_ZSTD
+# GDAL 3.13.2 with LERC_ZSTD
 
 macOS arm64 wheel for GDAL's Python bindings, built with
 `COMPRESS=LERC_ZSTD` support for GeoTIFF/COG.
