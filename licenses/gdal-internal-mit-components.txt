@@ -1,0 +1,17 @@
+The following components are compiled into libgdal and are MIT-licensed
+(SPDX identifiers taken from their source headers in GDAL 3.13.2).
+
+libgeotiff  — frmts/gtiff/libgeotiff  — SPDX: MIT
+  Copyright (c) 1999 Frank Warmerdam
+  Copyright (c) 2018 Even Rouault
+
+libopencad  — ogr/ogrsf_frmts/cad/libopencad  — SPDX: MIT
+  Copyright (c) 2016 Alexandr Borzykh
+  Copyright (c) 2016-2017 NextGIS
+
+shapelib    — ogr/ogrsf_frmts/shape/shapelib  — SPDX: MIT OR LGPL-2.0-or-later
+  Copyright (c) 1999, 2001 Frank Warmerdam
+  Copyright (c) 2011-2024 Even Rouault
+  Used under the MIT option.
+
+The MIT licence text is reproduced in gdal.txt.
