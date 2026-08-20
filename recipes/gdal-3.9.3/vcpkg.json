@@ -1,0 +1,14 @@
+{
+  "name": "gdal39-wheel-deps",
+  "version-string": "3.9.3",
+  "builtin-baseline": "10b7a178346f3f0abef60cecd5130e295afd8da4",
+  "dependencies": [
+    "proj",
+    { "name": "sqlite3", "features": ["rtree"] },
+    "zstd",
+    "geos",
+    "curl",
+    "expat",
+    "libpng"
+  ]
+}
