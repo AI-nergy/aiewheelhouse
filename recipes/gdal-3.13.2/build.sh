@@ -18,7 +18,7 @@ SRC="$WORK/gdal-$GDAL_VERSION"
 VCPKG_TREE="$HERE/vcpkg_installed/$VCPKG_TRIPLET"
 VENV="$HERE/.venv-build"
 PY="$VENV/bin/python"
-OUT="$HERE/../../dist"
+OUT="$HERE/../../dist/$(basename "$HERE")"
 
 export MACOSX_DEPLOYMENT_TARGET="$MACOS_TARGET"
 
